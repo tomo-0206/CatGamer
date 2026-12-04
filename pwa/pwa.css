@@ -1,0 +1,27 @@
+#cg-hunt { -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; }
+#cg-hunt .cg-pwa-status { margin:7px 0 14px; font-size:13px; color:var(--cg-muted); line-height:1.6; }
+#cg-hunt .cg-pwa-status[data-ready="true"] { color:var(--cg-green); }
+#cg-hunt .cg-pwa-update { width:100%; margin:0 0 14px; }
+#cg-hunt .cg-pwa-modal { position:fixed; inset:0; z-index:80; display:grid; place-items:center; padding:20px; background:#17251dcc; touch-action:none; }
+#cg-hunt .cg-pwa-panel { width:min(100%,470px); max-height:calc(var(--tablet-height,100dvh) - 40px); overflow:hidden; display:flex; flex-direction:column; border-radius:28px; background:var(--cg-paper); }
+#cg-hunt .cg-pwa-title { margin:0; padding:24px 24px 8px; font-size:22px; font-weight:600; }
+#cg-hunt .cg-pwa-scroll { min-height:0; overflow-y:auto; overscroll-behavior:contain; touch-action:pan-y; padding:0 24px 14px; font-size:14px; }
+#cg-hunt .cg-pwa-scroll p { margin:10px 0; }
+#cg-hunt .cg-pwa-scroll ol { margin:10px 0 16px; padding-left:21px; }
+#cg-hunt .cg-pwa-scroll li { padding:3px 0; }
+#cg-hunt .cg-pwa-scroll details { border-top:1px solid var(--cg-line); padding:14px 0 0; }
+#cg-hunt .cg-pwa-scroll summary { cursor:pointer; min-height:36px; font-weight:550; }
+#cg-hunt .cg-pwa-small { font-size:13px; color:var(--cg-muted); }
+#cg-hunt .cg-pwa-actions { display:flex; gap:10px; padding:8px 24px 24px; flex-shrink:0; }
+#cg-hunt .cg-pwa-actions button { flex:1; }
+#cg-hunt .cg-pwa-lock { position:fixed; top:calc(12px + env(safe-area-inset-top,0px)); right:calc(14px + env(safe-area-inset-right,0px)); z-index:45; display:grid; place-items:center; width:52px; height:52px; padding:5px; border:0; border-radius:50%; background:#26323bc9; color:#f0ebd4; touch-action:none; -webkit-user-select:none; user-select:none; }
+#cg-hunt .cg-pwa-lock::before { content:""; position:absolute; inset:0; border-radius:50%; background:conic-gradient(#e6cb68 var(--hold-angle,0deg),transparent 0); opacity:0; }
+#cg-hunt .cg-pwa-lock.holding::before { opacity:1; }
+#cg-hunt .cg-pwa-lock span { display:grid; place-items:center; width:42px; height:42px; border-radius:50%; background:#26323b; z-index:1; pointer-events:none; }
+#cg-hunt .cg-pwa-lock svg { width:20px; height:20px; }
+#cg-hunt.cg-pwa-locked .cg-game-head { display:none; }
+#cg-hunt.cg-pwa-locked .cg-arena { height:var(--tablet-height,100dvh); }
+#cg-hunt.cg-pwa-locked [data-end] button { visibility:hidden; pointer-events:none; }
+#cg-hunt.cg-pwa-locked .cg-end-copy::after { content:" 长按右上角小锁继续操作。"; }
+html[lang="en"] #cg-hunt.cg-pwa-locked .cg-end-copy::after { content:" Hold the top-right lock to continue."; }
+@media(max-height:560px) { #cg-hunt .cg-pwa-modal { padding:10px; } #cg-hunt .cg-pwa-panel { max-height:calc(var(--tablet-height,100dvh) - 20px); } #cg-hunt .cg-pwa-title { padding-top:18px; } #cg-hunt .cg-pwa-actions { padding-bottom:16px; } }

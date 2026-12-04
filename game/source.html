@@ -1,0 +1,382 @@
+<style id="cg-art-direction">
+#cg-hunt{--cg-paper:light-dark(#f7faf7,#202b26);--cg-card:light-dark(#fff,#2a3830);--cg-ink:light-dark(#2c4438,#edf3ed);--cg-muted:light-dark(#748278,#acbcb0);--cg-line:light-dark(#e3eae3,#3d4e42);--cg-green:light-dark(#466951,#bfd6bd);--cg-on:light-dark(#fff,#203527);--cg-lime:light-dark(#e7f0e4,#3c5141);--cg-stage:#26323b;--cg-hole:#16232c;--cg-ring:#3c4a53;--cg-stone:#485760;--cg-mouse:#e6cb68;--cg-pink:#a88e36;--cg-eye:#27333c;--cg-fish:#e6cb68;--cg-bug:#e6cb68;font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--cg-ink);padding:12px}
+#cg-hunt *{box-sizing:border-box}#cg-hunt [hidden]{display:none!important}#cg-hunt button,#cg-hunt select{font:inherit;color:inherit}#cg-hunt button{cursor:pointer;-webkit-tap-highlight-color:transparent}#cg-hunt button:disabled{opacity:.4;cursor:default}#cg-hunt button:focus-visible,#cg-hunt summary:focus-visible,#cg-hunt select:focus-visible{outline:3px solid var(--cg-green);outline-offset:4px}#cg-hunt svg{display:block;flex-shrink:0;width:24px;height:24px}
+#cg-hunt .cg-tablet{max-width:1040px;margin:auto;overflow:hidden;background:var(--cg-paper);border-radius:28px}#cg-hunt .cg-home{display:flex;flex-direction:column;height:min(760px,94vh);min-height:540px}#cg-hunt .cg-head{display:flex;align-items:center;justify-content:space-between;padding:24px 30px;gap:16px;flex-shrink:0}#cg-hunt .cg-brand{display:flex;align-items:center;gap:10px;letter-spacing:-.6px;font-size:21px}#cg-hunt .cg-brand strong{font-weight:650}#cg-hunt .cg-brand svg{width:31px;height:31px;color:var(--cg-green)}#cg-hunt .cg-config{display:grid;place-items:center;width:46px;height:46px;border:0;border-radius:50%;background:var(--cg-card);color:var(--cg-ink)}#cg-hunt .cg-config svg{width:23px;height:23px}#cg-hunt .cg-hero{display:flex;flex:1;min-height:0;padding:0 28px}#cg-hunt .cg-scene{position:relative;flex:1;min-height:0;border-radius:28px;overflow:hidden;background:var(--cg-play-bg,var(--cg-stage))}#cg-hunt .cg-scene canvas{display:block;width:100%;height:100%}#cg-hunt .cg-scene-caption{position:absolute;bottom:20px;left:24px;color:#d9e1df;font-size:13px;pointer-events:none;opacity:.6;letter-spacing:1px}#cg-hunt .cg-toolbar{display:flex;justify-content:space-between;align-items:center;gap:32px;padding:24px 30px 28px;flex-shrink:0}#cg-hunt .cg-choices{display:flex;align-items:center;gap:12px}#cg-hunt .cg-toy{display:flex;align-items:center;justify-content:center;gap:10px;min-width:112px;min-height:78px;padding:10px 18px;border:2px solid transparent;border-radius:22px;background:transparent;color:var(--cg-muted)}#cg-hunt .cg-toy svg{width:50px;height:50px}#cg-hunt .cg-toy strong{font-size:15px;font-weight:500;white-space:nowrap}#cg-hunt .cg-toy[aria-pressed=true]{border-color:var(--cg-green);background:var(--cg-lime);color:var(--cg-ink)}#cg-hunt .cg-primary{display:flex;align-items:center;justify-content:center;gap:11px;min-height:52px;padding:13px 24px;border:0;border-radius:18px;background:var(--cg-green);color:var(--cg-on);font-size:16px;font-weight:600}#cg-hunt .cg-primary svg{width:21px;height:21px}#cg-hunt .cg-main-start{min-width:210px;min-height:66px;border-radius:23px;font-size:18px}#cg-hunt .cg-wide{width:100%}#cg-hunt .cg-secondary{min-height:48px;padding:12px 18px;border:1px solid var(--cg-line);border-radius:16px;background:transparent;font-size:14px}
+#cg-hunt .cg-settings-sheet{padding:28px;min-height:600px;background:var(--cg-paper);display:flex;flex-direction:column}#cg-hunt .cg-settings-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px;flex-shrink:0}#cg-hunt .cg-settings-head h3{font-size:24px;font-weight:650;margin:0}#cg-hunt .cg-settings-tabs{display:flex;padding:5px;background:var(--cg-lime);border-radius:17px;margin-bottom:14px;gap:4px;flex-shrink:0}#cg-hunt .cg-settings-tabs button{flex:1;min-height:45px;border:0;border-radius:13px;background:transparent;color:var(--cg-muted);font-size:15px}#cg-hunt .cg-settings-tabs button[aria-selected=true]{background:var(--cg-card);color:var(--cg-ink);font-weight:600}#cg-hunt .cg-settings-body{min-height:0;flex:1;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;touch-action:pan-y;padding:0 2px 8px;scrollbar-width:thin;scrollbar-color:var(--cg-line) transparent}#cg-hunt .cg-setting-row{padding:18px 0;border-bottom:1px solid var(--cg-line)}#cg-hunt .cg-setting-row:last-child{border-bottom:0}#cg-hunt .cg-label{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;font-weight:550;margin:0 0 10px}#cg-hunt .cg-segment{display:flex;gap:5px;padding:4px;border-radius:15px;background:var(--cg-card)}#cg-hunt .cg-segment button{flex:1;min-height:42px;padding:9px 5px;border:0;border-radius:11px;background:transparent;font-size:14px;white-space:nowrap;color:var(--cg-muted)}#cg-hunt .cg-segment button[aria-pressed=true]{background:var(--cg-lime);color:var(--cg-ink);font-weight:600}#cg-hunt .cg-options{display:grid;grid-template-columns:1fr 1fr;gap:24px}#cg-hunt .cg-options>.cg-setting-row{border-bottom:1px solid var(--cg-line)}#cg-hunt .cg-listen{display:inline-flex;align-items:center;gap:5px;min-height:30px;padding:3px 7px;border:0;border-radius:9px;background:transparent;font-size:13px;color:var(--cg-muted)}#cg-hunt .cg-listen svg{width:16px;height:16px}#cg-hunt .cg-setting-duration{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:19px 0 4px;font-size:14px}#cg-hunt .cg-duration{appearance:none;-webkit-appearance:none;min-height:44px;max-width:68%;padding:10px 32px 10px 15px;border:0;border-radius:13px;background:var(--cg-card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='m3 5 4 4 4-4' fill='none' stroke='%23748278' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 12px center;color:var(--cg-ink);font-size:14px}#cg-hunt .cg-help{margin:9px 0 0;color:var(--cg-muted);font-size:12px;line-height:1.6}#cg-hunt .cg-help:empty{display:none}#cg-hunt .cg-duration-note[data-long=true]{color:light-dark(#97693d,#dfbd91)}#cg-hunt .cg-palettes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}#cg-hunt .cg-palette{display:flex;flex-direction:column;align-items:center;gap:8px;padding:13px 5px;border:2px solid transparent;border-radius:17px;background:var(--cg-card);font-size:14px}#cg-hunt .cg-palette[aria-pressed=true]{border-color:var(--cg-green)}#cg-hunt .cg-swatch{display:grid;place-items:center;width:100%;max-width:110px;height:54px;border-radius:10px}#cg-hunt .cg-swatch::after{content:"";width:23px;height:17px;border-radius:50%}#cg-hunt .cg-blue{background:#edf2f0}#cg-hunt .cg-blue::after{background:#337eb2}#cg-hunt .cg-yellow{background:#26323b}#cg-hunt .cg-yellow::after{background:#e6cb68}#cg-hunt .cg-gray{background:#edf2f0}#cg-hunt .cg-gray::after{background:#45545b}#cg-hunt .cg-settings-footer{padding-top:14px;flex-shrink:0}#cg-hunt .cg-audio-note{font-size:12px;color:var(--cg-muted);margin:8px 0 0}#cg-hunt .cg-audio-note:empty{display:none}#cg-hunt .cg-text-link{display:flex;align-items:center;justify-content:space-between;width:100%;padding:18px 0;min-height:56px;border:0;border-bottom:1px solid var(--cg-line);background:transparent;font-size:14px;text-align:left}#cg-hunt .cg-text-link::after{content:"›";font-size:23px;color:var(--cg-muted)}#cg-hunt .cg-about{font-size:12px;color:var(--cg-muted);margin:20px 0 8px}
+#cg-hunt .cg-game{position:relative;background:var(--cg-play-bg,var(--cg-stage))}#cg-hunt .cg-game-head{display:flex;align-items:center;justify-content:space-between;padding:10px 18px;height:60px;background:var(--cg-paper)}#cg-hunt .cg-hold{padding:8px 12px;border:0;border-radius:12px;background:var(--cg-card);font-size:13px;min-height:40px;touch-action:none;user-select:none}#cg-hunt .cg-hold.cg-held{background:var(--cg-green);color:var(--cg-on)}#cg-hunt .cg-game-meta{font-size:14px;font-variant-numeric:tabular-nums;color:var(--cg-muted)}#cg-hunt .cg-arena{height:500px;position:relative;overflow:hidden;touch-action:none;user-select:none}#cg-hunt .cg-arena canvas{display:block;width:100%;height:100%;touch-action:none}#cg-hunt .cg-hit{position:absolute;width:110px;height:110px;border:0;background:transparent;padding:0;border-radius:50%;touch-action:none}#cg-hunt .cg-overlay{position:absolute;inset:0;z-index:4;display:flex;align-items:center;justify-content:center;background:#26323bbd;padding:24px}#cg-hunt .cg-pause-card{background:var(--cg-paper);padding:30px;max-width:380px;width:100%;border-radius:28px;text-align:center}#cg-hunt .cg-pause-card h3{font-size:24px;font-weight:600;margin:0 0 24px}#cg-hunt .cg-pause-card .cg-segment{margin-bottom:24px}#cg-hunt .cg-pause-card .cg-secondary{width:100%;margin-top:10px}#cg-hunt .cg-end{min-height:560px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px}#cg-hunt .cg-end-mark{display:grid;place-items:center;width:88px;height:88px;border-radius:32px;background:var(--cg-lime);color:var(--cg-green);margin-bottom:24px}#cg-hunt .cg-end-mark svg{width:43px;height:43px}#cg-hunt .cg-end h2{font-size:28px;font-weight:600;margin:0}#cg-hunt .cg-end-copy{font-size:14px;color:var(--cg-muted);margin:12px 0 32px}#cg-hunt .cg-end .cg-primary{min-width:200px}
+#cg-hunt .cg-usage{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:24px;background:light-dark(#dbe5ddcc,#111b15dd);touch-action:none}#cg-hunt .cg-usage-panel{display:flex;flex-direction:column;max-height:calc(var(--tablet-height,100dvh) - 48px);width:min(100%,480px);min-height:0;border-radius:30px;background:var(--cg-paper);overflow:hidden}#cg-hunt .cg-usage-head{padding:28px 28px 10px;flex-shrink:0}#cg-hunt .cg-usage-mascot{display:grid;place-items:center;width:58px;height:58px;border-radius:22px;background:var(--cg-lime);color:var(--cg-green);margin-bottom:18px}#cg-hunt .cg-usage-mascot svg{width:35px;height:35px}#cg-hunt .cg-usage-head h2{font-size:23px;font-weight:600;letter-spacing:-.5px;margin:0}#cg-hunt .cg-usage-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;padding:6px 28px 14px;font-size:14px;line-height:1.65}#cg-hunt .cg-usage-tips{display:grid;gap:18px;margin:14px 0 20px}#cg-hunt .cg-usage-tip{display:flex;align-items:center;gap:14px}#cg-hunt .cg-usage-tip>svg{width:25px;height:25px;color:var(--cg-green)}#cg-hunt .cg-usage-tip strong{display:block;font-size:14px;font-weight:550}#cg-hunt .cg-usage-tip p{font-size:13px;color:var(--cg-muted);margin:1px 0 0}#cg-hunt .cg-usage-details{border-top:1px solid var(--cg-line);padding-top:12px;font-size:12px;color:var(--cg-muted)}#cg-hunt .cg-usage-details summary{cursor:pointer;list-style:none;font-size:13px;padding:4px 0;min-height:30px}#cg-hunt .cg-usage-details summary::-webkit-details-marker{display:none}#cg-hunt .cg-usage-details summary::after{content:"＋";float:right}#cg-hunt .cg-usage-details[open] summary::after{content:"−"}#cg-hunt .cg-usage-details p{margin:10px 0}#cg-hunt .cg-usage-actions{display:flex;gap:10px;padding:10px 28px 26px;flex-shrink:0}#cg-hunt .cg-usage-actions .cg-primary{flex:1}#cg-hunt .cg-usage-actions .cg-secondary{font-size:13px;border:0;padding-left:0;color:var(--cg-muted)}#cg-hunt .cg-usage-scroll:focus{outline:none}#cg-hunt .cg-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#cg-hunt .cg-usage-preference{flex-shrink:0;padding:0 28px 6px}#cg-hunt .cg-usage-preference label{display:flex;align-items:center;gap:9px;min-height:36px;font-size:14px;cursor:pointer}#cg-hunt .cg-usage-preference input{width:18px;height:18px;margin:0;accent-color:var(--cg-green);cursor:pointer}#cg-hunt .cg-usage-preference input:focus-visible{outline:2px solid var(--cg-green);outline-offset:3px}#cg-hunt .cg-usage-preference p{font-size:12px;color:var(--cg-muted);margin:0 0 2px 27px}
+@media(max-width:620px){#cg-hunt{padding:0}#cg-hunt .cg-tablet{border-radius:0}#cg-hunt .cg-head{padding:18px 20px}#cg-hunt .cg-brand{font-size:20px}#cg-hunt .cg-hero{padding:0 16px}#cg-hunt .cg-scene{border-radius:23px}#cg-hunt .cg-toolbar{flex-direction:column;gap:16px;padding:18px 20px 22px}#cg-hunt .cg-choices{width:100%;gap:8px}#cg-hunt .cg-toy{min-width:0;flex:1;min-height:84px;flex-direction:column;gap:3px;padding:5px 10px;border-radius:20px}#cg-hunt .cg-toy svg{width:45px;height:45px}#cg-hunt .cg-toy strong{font-size:13px}#cg-hunt .cg-main-start{width:100%;min-height:56px;font-size:17px;border-radius:18px}#cg-hunt .cg-settings-sheet{padding:22px 20px}#cg-hunt .cg-options{gap:16px}#cg-hunt .cg-settings-head{margin-bottom:18px}#cg-hunt .cg-usage{padding:16px}#cg-hunt .cg-usage-panel{max-height:calc(var(--tablet-height,100dvh) - 32px)}#cg-hunt .cg-usage-head{padding:24px 24px 8px}#cg-hunt .cg-usage-scroll{padding-left:24px;padding-right:24px}#cg-hunt .cg-usage-actions{padding-left:24px;padding-right:24px}#cg-hunt .cg-scene-caption{left:20px;bottom:16px}}
+@media(max-height:560px) and (min-width:621px){#cg-hunt .cg-head{padding-top:12px;padding-bottom:12px}#cg-hunt .cg-toolbar{padding-top:12px;padding-bottom:14px}#cg-hunt .cg-toy{min-height:60px}#cg-hunt .cg-main-start{min-height:56px}#cg-hunt .cg-usage-mascot{display:none}#cg-hunt .cg-usage-head{padding-top:20px}#cg-hunt .cg-usage-tips{gap:10px;margin-top:8px}#cg-hunt .cg-usage-actions{padding-bottom:18px}}
+@media(max-width:480px){#cg-hunt .cg-options{grid-template-columns:1fr;gap:0}}
+@media(prefers-reduced-motion:no-preference){#cg-hunt button{transition:background .16s,border-color .16s,transform .16s}#cg-hunt button:active:not(:disabled){transform:scale(.97)}}
+</style>
+<div id="cg-hunt" aria-label="CatGamer"><div class="cg-tablet"><section class="cg-home" data-home aria-label="主人首页">
+<header class="cg-head"><div class="cg-brand"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11 4 4l6 4a13 13 0 0 1 4 0l6-4-1 7c3 8-1 11-7 11S2 19 5 11Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 14v1m8-1v1m-5 3 1 1 1-1" fill="none" stroke="var(--cg-paper)" stroke-width="1.7" stroke-linecap="round"/></svg><strong>CatGamer</strong></div><button type="button" class="cg-config" data-settings-open aria-label="设置"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 1-2h4l1 2 3 2h2l2 4-1 2 1 2-2 4h-2l-3 2-1 2h-4l-1-2-3-2H4l-2-4 1-2-1-2 2-4h2Z" transform="translate(2 2) scale(.83)" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button></header>
+<div class="cg-hero"><div class="cg-scene" aria-label="猎场预览"><canvas data-preview role="img" aria-label="小鼠场景预览"></canvas><span class="cg-scene-caption" data-preview-caption>捉迷藏</span></div></div>
+<div class="cg-toolbar"><div class="cg-choices" aria-label="选择猎物"><button type="button" class="cg-toy" data-toy="mouse" aria-pressed="true"><svg class="" viewBox="0 0 64 64" aria-hidden="true"><path d="M19 38C5 46 4 25 12 26" fill="none" stroke="#bd9fae" stroke-width="3.2" stroke-linecap="round"/><ellipse cx="33" cy="34" rx="19" ry="13" fill="#9c9ec0"/><circle cx="35" cy="19" r="10" fill="#9c9ec0"/><circle cx="35" cy="19" r="5.5" fill="#ecc8d2"/><path d="M36 24c11-1 20 6 22 12-3 7-14 11-23 7Z" fill="#9c9ec0"/><circle cx="47" cy="32" r="2.3" fill="#34394e"/><circle cx="47.6" cy="31.3" r=".7" fill="#fff"/><ellipse cx="57" cy="36" rx="2.5" ry="2" fill="#69566c"/><path d="m52 39 8 3m-9-3 9-1" stroke="#69566c" stroke-width="1.2" stroke-linecap="round"/></svg><strong>小鼠</strong></button><button type="button" class="cg-toy" data-toy="fish" aria-pressed="false"><svg class="" viewBox="0 0 64 64" aria-hidden="true"><path d="M23 32 8 20c-3 10-3 14 0 24Z" fill="#83b6ca"/><path d="m30 20 8-10 9 14m-15 18 9 10 6-12" fill="#8fc4d7"/><ellipse cx="38" cy="32" rx="21" ry="15" fill="#9acfe0"/><path d="M40 22q-5 10 0 21" fill="none" stroke="#6aa7bd" stroke-width="1.8" stroke-linecap="round"/><circle cx="49" cy="29" r="2.4" fill="#2e5664"/><circle cx="49.7" cy="28.3" r=".7" fill="#fff"/><path d="m56 36 3-1" stroke="#4c7f91" stroke-width="1.6" stroke-linecap="round"/><circle cx="17" cy="12" r="3" fill="none" stroke="#9acfe0" stroke-width="2"/></svg><strong>小鱼</strong></button><button type="button" class="cg-toy" data-toy="bug" aria-pressed="false"><svg class="" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#71866c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m21 25-10-4m10 12-11 2m13 7-10 7m30-24 10-4M43 33l11 2M41 42l10 7M27 14l-6-6m16 6 6-6"/></g><ellipse cx="32" cy="20" rx="10" ry="9" fill="#81977b"/><ellipse cx="32" cy="36" rx="17" ry="20" fill="#a9bfa2"/><path d="M32 20v34" stroke="#81977b" stroke-width="2"/><g fill="#81977b"><circle cx="24" cy="30" r="3"/><circle cx="41" cy="34" r="3.5"/><circle cx="23" cy="42" r="3.5"/><circle cx="38" cy="46" r="2.5"/></g><circle cx="28" cy="17" r="1.7" fill="#2e4735"/><circle cx="36" cy="17" r="1.7" fill="#2e4735"/></svg><strong>甲虫</strong></button></div><button type="button" class="cg-primary cg-main-start" data-start><svg class="" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="7" cy="7" rx="2.4" ry="3" transform="rotate(-25 7 7)" fill="currentColor"/><ellipse cx="17" cy="7" rx="2.4" ry="3" transform="rotate(25 17 7)" fill="currentColor"/><ellipse cx="3.5" cy="12" rx="2.1" ry="2.6" transform="rotate(-35 3.5 12)" fill="currentColor"/><ellipse cx="20.5" cy="12" rx="2.1" ry="2.6" transform="rotate(35 20.5 12)" fill="currentColor"/><path d="M6 19c0-3 3-7 6-7s6 4 6 7c0 4-4 2-6 2s-6 2-6-2Z" fill="currentColor"/></svg><span>开始玩</span></button></div>
+</section><section class="cg-settings-sheet" data-settings hidden aria-label="设置"><header class="cg-settings-head"><h3>设置</h3><button type="button" class="cg-config" data-settings-close aria-label="关闭设置"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></header><div class="cg-settings-tabs" role="tablist" aria-label="设置分类"><button type="button" role="tab" id="cg-tab-play" data-settings-tab="play" aria-controls="cg-panel-play" aria-selected="true" tabindex="0">玩法</button><button type="button" role="tab" id="cg-tab-audio" data-settings-tab="audio" aria-controls="cg-panel-audio" aria-selected="false" tabindex="-1">声音</button><button type="button" role="tab" id="cg-tab-more" data-settings-tab="more" aria-controls="cg-panel-more" aria-selected="false" tabindex="-1">更多</button></div><div class="cg-settings-body" data-settings-scroll><div id="cg-panel-play" role="tabpanel" aria-labelledby="cg-tab-play" data-settings-panel="play" ><div class="cg-setting-row"><div class="cg-label">移动</div><div class="cg-segment" aria-label="移动玩法"><button type="button" data-pattern="hunt" aria-pressed="true">跑跑躲躲</button><button type="button" data-pattern="continuous" aria-pressed="false">一直追</button></div></div><div class="cg-setting-row"><div class="cg-label">速度</div><div class="cg-segment" aria-label="移动速度"><button type="button" data-pace="gentle" aria-pressed="false">慢悠悠</button><button type="button" data-pace="burst" aria-pressed="true">小飞奔</button></div></div><div class="cg-options"><div class="cg-setting-row"><div class="cg-label">大小</div><div class="cg-segment" aria-label="猎物大小"><button type="button" data-size="1" aria-pressed="false">小</button><button type="button" data-size="2" aria-pressed="true">中</button><button type="button" data-size="3" aria-pressed="false">大</button></div></div><div class="cg-setting-row"><div class="cg-label">数量</div><div class="cg-segment" aria-label="猎物数量"><button type="button" data-count="1" aria-pressed="true">1</button><button type="button" data-count="2" aria-pressed="false">2</button><button type="button" data-count="3" aria-pressed="false">3</button><button type="button" data-count="4" aria-pressed="false">4</button><button type="button" data-count="5" aria-pressed="false">5</button></div></div></div><label class="cg-setting-duration"><span>玩多久</span><select class="cg-duration" data-duration aria-label="本次时长"><option value="0.5" >30 秒</option><option value="1" >1 分钟</option><option value="2" selected>2 分钟</option><option value="3" >3 分钟</option><option value="5" >5 分钟 · 不建议连续</option><option value="10" >10 分钟 · 不建议连续</option><option value="15" >15 分钟 · 不建议连续</option><option value="20" >20 分钟 · 不建议连续</option><option value="30" >30 分钟 · 不建议连续</option></select></label><p class="cg-help cg-duration-note" data-duration-note aria-live="polite">建议每次 1–2 分钟。</p></div><div id="cg-panel-audio" role="tabpanel" aria-labelledby="cg-tab-audio" data-settings-panel="audio" hidden><div class="cg-setting-row"><div class="cg-label"><span>声音</span><button type="button" class="cg-listen" data-listen disabled><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h4l5-4v12l-5-4H4Zm13-2c3 2 3 6 0 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>试听</button></div><div class="cg-segment" aria-label="声音模式"><button type="button" data-sound="off" aria-pressed="false">静音</button><button type="button" data-sound="rustle" aria-pressed="false">猎物叫声</button><button type="button" data-sound="both" aria-pressed="true">叫声＋抓住</button></div></div><div class="cg-setting-row"><div class="cg-label"><span>抓住的声音</span><button type="button" class="cg-listen" data-catch-listen><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h4l5-4v12l-5-4H4Zm13-2c3 2 3 6 0 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>试听</button></div><div class="cg-segment" aria-label="抓住声音"><button type="button" data-catch-sound="feather" aria-pressed="false">羽毛沙沙</button><button type="button" data-catch-sound="bell" aria-pressed="false">小铃铛</button><button type="button" data-catch-sound="random" aria-pressed="true">随机</button></div></div><div class="cg-setting-row"><div class="cg-label"><span>抓住的震动</span><button type="button" class="cg-listen" data-haptic-test>试一下</button></div><div class="cg-segment" aria-label="抓住震动"><button type="button" data-haptics="0" aria-pressed="false">关</button><button type="button" data-haptics="1" aria-pressed="true">轻轻的</button><button type="button" data-haptics="2" aria-pressed="false">明显些</button></div><p class="cg-help" data-haptic-note aria-live="polite"></p></div><p class="cg-help">先调低平板音量，再让猫咪试试。</p></div><div id="cg-panel-more" role="tabpanel" aria-labelledby="cg-tab-more" data-settings-panel="more" hidden><div class="cg-setting-row"><div class="cg-label">画面配色</div><div class="cg-palettes" aria-label="游戏配色"><button type="button" class="cg-palette" data-palette="blue" aria-pressed="false"><span class="cg-swatch cg-blue" aria-hidden="true"></span>浅底蓝</button><button type="button" class="cg-palette" data-palette="yellow" aria-pressed="true"><span class="cg-swatch cg-yellow" aria-hidden="true"></span>深底黄</button><button type="button" class="cg-palette" data-palette="gray" aria-pressed="false"><span class="cg-swatch cg-gray" aria-hidden="true"></span>浅底灰</button></div></div><div class="cg-native-options" data-native-options></div><button type="button" class="cg-text-link" data-usage-open>使用提示</button><p class="cg-about">CatGamer <span data-app-version></span></p></div></div><footer class="cg-settings-footer"><button type="button" class="cg-primary cg-wide" data-settings-done>完成</button><p class="cg-audio-note" data-audio-note aria-live="polite"></p></footer></section>    <section class="cg-game" data-game hidden aria-label="猫咪互动画面">
+      <header class="cg-game-head"><button type="button" class="cg-hold cursor-interaction" data-hold aria-label="长按一秒暂停">长按暂停</button><div class="cg-game-meta"><span data-timer>2:00</span></div></header>
+      <div class="cg-arena" data-arena><canvas data-play role="img" aria-label="猎物在洞口探头、移动、停顿和躲藏"></canvas><button type="button" class="cg-hit" data-hit data-prey-index="0" aria-label="触碰猎物 1" hidden></button><button type="button" class="cg-hit" data-hit data-prey-index="1" aria-label="触碰猎物 2" hidden></button><button type="button" class="cg-hit" data-hit data-prey-index="2" aria-label="触碰猎物 3" hidden></button><button type="button" class="cg-hit" data-hit data-prey-index="3" aria-label="触碰猎物 4" hidden></button><button type="button" class="cg-hit" data-hit data-prey-index="4" aria-label="触碰猎物 5" hidden></button></div>
+      <div class="cg-overlay" data-pause hidden><div class="cg-pause-card"><h3>已暂停</h3><div class="cg-segment" data-sound-group aria-label="声音"><button type="button" class="cursor-interaction" data-sound="off" aria-pressed="true">静音</button><button type="button" class="cursor-interaction" data-sound="rustle" aria-pressed="false">猎物叫声</button><button type="button" class="cursor-interaction" data-sound="both" aria-pressed="false">叫声＋抓住</button></div><button type="button" class="cg-primary cg-wide cursor-interaction" data-resume>继续<svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></button><button type="button" class="cg-secondary cursor-interaction" data-finish>结束</button></div></div>
+    </section>
+<section class="cg-usage" data-usage hidden role="dialog" aria-modal="true" aria-labelledby="cg-usage-title"><div class="cg-usage-panel"><header class="cg-usage-head"><div class="cg-usage-mascot"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11 4 4l6 4a13 13 0 0 1 4 0l6-4-1 7c3 8-1 11-7 11S2 19 5 11Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 14v1m8-1v1m-5 3 1 1 1-1" fill="none" stroke="var(--cg-paper)" stroke-width="1.7" stroke-linecap="round"/></svg></div><h2 id="cg-usage-title">开玩前，小小提醒</h2></header><div class="cg-usage-scroll" data-usage-scroll tabindex="0"><div class="cg-usage-tips">
+<div class="cg-usage-tip"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg><div><strong>玩一会儿，歇一会儿</strong><p>建议每次 1–2 分钟，主人陪在旁边。</p></div></div>
+<div class="cg-usage-tip"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 18h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><div><strong>平放设备，保护屏幕</strong><p>留意抓咬和发热，声音、震动先调轻。</p></div></div>
+<div class="cg-usage-tip"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S3 15 3 9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6-9 11-9 11Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><div><strong>跟着猫咪的心情</strong><p>不想玩就停，结束后换个实体玩具。</p></div></div>
+</div><details class="cg-usage-details" data-usage-details><summary>详细说明与隐私</summary><p>本测试版仅供研究、学习与体验测试，不用于诊断或治疗，也不保证训练或行为改善效果。</p><p>请在旁看护，不要强迫参与；猫咪躲避、紧张或烦躁时立即停止。设备请平放，做好防抓伤、防跌落保护，避免啃咬设备与线缆；屏幕破损或明显发热时停止使用。</p><p>较长时长不代表适合连续游玩。屏幕互动不能替代实体玩具、运动和日常陪伴。</p><p>声音和震动效果取决于设备，系统保留解除固定入口。</p><p>本软件仅提供屏幕互动功能，猫咪看护、设备保护及游玩安排由使用者负责。因使用者未遵守提示或不当使用造成的损失，由其依法承担相应责任。</p><p>本测试版离线运行，设置只保存在本机；震动权限仅用于互动反馈。</p></details></div><div class="cg-usage-preference"><label><input type="checkbox" data-usage-skip aria-describedby="cg-usage-reset-note"><span>下次不再提示</span></label><p id="cg-usage-reset-note">软件更新后会再次提示</p></div><footer class="cg-usage-actions"><button type="button" class="cg-secondary" data-usage-decline>先不玩</button><button type="button" class="cg-primary" data-usage-accept>知道啦</button></footer></div></section><section class="cg-end" data-end hidden aria-label="互动结束"><div class="cg-end-mark"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14a8 8 0 0 1-9-9 8 8 0 1 0 9 9Z" fill="currentColor"/><path d="M17 4v4m-2-2h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h2>歇一会儿吧</h2><p class="cg-end-copy">换个实体玩具，陪它抓一抓。</p><button type="button" class="cg-primary" data-home-return>回到首页</button></section><span class="cg-sr" data-announcement aria-live="polite"></span></div></div>
+<script data-hunt-engine>
+// The build reads the release values from AndroidManifest.xml.
+globalThis.CatGamerRelease={version:'0.1.10',build:11};
+globalThis.CatHuntEngine=class {
+  constructor({toy='mouse',pace='burst',pattern='hunt',random=Math.random,reduced=false}={}){
+    this.toy=toy;this.pace=pace;this.pattern=pattern;this.random=random;this.reduced=reduced;
+    this.phase='hidden';this.time=0;this.duration=500;this.x=.13;this.y=.67;this.face=1;this.coverFace=1;this.alpha=0;this.catches=0;this.cycle=0;this.change=0;this.held=false;this.coverAmount=1;
+    this.holes=[{x:.13,y:.67},{x:.87,y:.32}];this.origin={...this.holes[0]};this.cover={...this.origin};this.from={x:this.x,y:this.y};this.to={...this.from};this.startCover=1;this.heading=0;this.curve=null;this.dashesRemaining=0;
+    if(pattern==='continuous'){this.x=.3;this.y=.55;this.alpha=1;this.coverAmount=0;this.cruise();}
+  }
+  rand(a,b){return a+(b-a)*this.random();}
+  enter(phase,duration,to){this.phase=phase;this.time=0;this.duration=duration;this.from={x:this.x,y:this.y};this.to=to||{...this.from};this.curve=null;this.startCover=this.coverAmount;if(Math.abs(this.to.x-this.x)>.005)this.face=this.to.x>this.x?1:-1;this.change++;}
+  speedDuration(base){return base*(this.pace==='gentle'?1.7:.68)*(this.reduced?2:1);}
+  clamp(value,lo,hi){return Math.max(lo,Math.min(hi,value));}
+  target(min=.18,max=.44){
+    const reflect=(v,lo,hi)=>v<lo?lo+(lo-v):v>hi?hi-(v-hi):v;
+    for(let i=0;i<16;i++){
+      const angle=this.heading+this.rand(-2.4,2.4)+(this.random()<.28?Math.PI:0),distance=this.rand(min,max);
+      const x=this.clamp(reflect(this.x+Math.cos(angle)*distance,.16,.84),.16,.84),y=this.clamp(reflect(this.y+Math.sin(angle)*distance,.22,.78),.22,.78);
+      if(Math.hypot(x-this.x,y-this.y)>=min*.65)return{x,y};
+    }
+    return{x:this.x<.5?.72:.28,y:this.rand(.28,.72)};
+  }
+  travel(phase,duration,to,bend=.12){
+    this.enter(phase,duration,to);
+    const dx=to.x-this.x,dy=to.y-this.y,distance=Math.hypot(dx,dy)||1,nx=-dy/distance,ny=dx/distance;
+    this.heading=Math.atan2(dy,dx);
+    if(this.reduced)return;
+    const a=this.rand(-bend,bend),b=this.rand(-bend,bend);
+    this.curve=[{x:this.clamp(this.x+dx*.28+nx*a,.10,.90),y:this.clamp(this.y+dy*.28+ny*a,.16,.84)},{x:this.clamp(this.x+dx*.72+nx*b,.10,.90),y:this.clamp(this.y+dy*.72+ny*b,.16,.84)}];
+  }
+  cruise(){
+    const to=this.target(.20,.50),distance=Math.hypot(to.x-this.x,to.y-this.y),toySpeed=this.toy==='bug'?.75:this.toy==='fish'?.9:1;
+    this.coverAmount=0;this.alpha=1;this.travel('cruise',this.speedDuration(this.clamp(distance/(.43*toySpeed)*1000,400,1350)),to,.16);
+  }
+  dash(){
+    const to=this.target(this.toy==='bug'?.14:.18,this.toy==='bug'?.30:.43),distance=Math.hypot(to.x-this.x,to.y-this.y),toySpeed=this.toy==='mouse'?.62:this.toy==='fish'?.51:.40;
+    this.travel('dash',this.speedDuration(this.clamp(distance/toySpeed*1000,350,900)),to,this.toy==='fish'?.18:.13);
+  }
+  retreat(nearest=false){const hole=nearest?this.holes.reduce((a,b)=>Math.hypot(a.x-this.x,a.y-this.y)<Math.hypot(b.x-this.x,b.y-this.y)?a:b):this.holes[this.origin.x<.5?1:0];this.cover={...hole};this.travel('retreat',this.speedDuration(this.rand(700,1000)),this.cover,.07);if(this.startCover===0)this.coverFace=this.face;}
+  next(){
+    if(this.pattern==='continuous'){this.cruise();return;}
+    if(this.phase==='hidden'||this.phase==='tucked'){
+      const first=this.phase==='hidden';this.origin={...this.cover};const direction=this.origin.x<.5?1:-1;
+      this.enter(first?'peek':'emerge',this.pace==='gentle'?this.rand(800,1150):this.rand(600,900),{x:this.origin.x+direction*.12,y:this.origin.y+(this.origin.y>.5?-.025:.025)});
+    }else if(this.phase==='peek'||this.phase==='emerge'){
+      this.alpha=1;this.coverAmount=0;this.enter('watch',this.pace==='gentle'?this.rand(650,1050):this.rand(300,650));
+    }else if(this.phase==='watch'){
+      this.dashesRemaining=this.pace==='gentle'?1:Math.floor(this.rand(2,5));this.dash();
+    }else if(this.phase==='dash'){
+      if(--this.dashesRemaining>0){this.dash();return;}
+      this.enter('pause',this.pace==='gentle'?this.rand(1500,2300):this.random()<.25?this.rand(850,1350):this.rand(250,650));
+    }else if(this.phase==='pause'){
+      this.retreat();
+    }else if(this.phase==='retreat'){
+      this.coverAmount=1;this.cycle++;this.enter('tucked',this.pace==='gentle'?this.rand(1300,2100):this.rand(700,1400));
+    }else if(this.phase==='caught'){
+      this.retreat(true);
+    }
+  }
+  update(dt){
+    this.time+=Math.min(Math.max(dt,0),100);
+    if(this.phase==='caught'&&this.held)this.time=Math.min(this.time,this.duration-1);
+    const t=Math.min(1,this.time/this.duration),ease=t*t*(3-2*t);
+    if(['peek','emerge','dash','retreat','cruise'].includes(this.phase)){
+      const progress=this.phase==='cruise'?t:this.phase==='dash'?t*(.65+.35*t):ease,previous={x:this.x,y:this.y};
+      if(this.curve){const u=1-progress,[a,b]=this.curve;this.x=u*u*u*this.from.x+3*u*u*progress*a.x+3*u*progress*progress*b.x+progress*progress*progress*this.to.x;this.y=u*u*u*this.from.y+3*u*u*progress*a.y+3*u*progress*progress*b.y+progress*progress*progress*this.to.y;}
+      else{this.x=this.from.x+(this.to.x-this.from.x)*progress;this.y=this.from.y+(this.to.y-this.from.y)*progress;}
+      const dx=this.x-previous.x,dy=this.y-previous.y;if(Math.hypot(dx,dy)>.0001){this.heading=Math.atan2(dy,dx);if(Math.abs(dx)>.0005)this.face=dx>0?1:-1;}
+    }
+    if(this.phase==='peek'||this.phase==='emerge'){this.alpha=this.phase==='peek'?Math.min(1,t*3):1;this.coverAmount=this.startCover*(1-ease);}
+    if(this.phase==='retreat')this.coverAmount=this.startCover+(1-this.startCover)*Math.max(0,(t-.55)/.45);
+    if(this.time>=this.duration)this.next();return this;
+  }
+  canCatch(){return this.phase!=='hidden'&&this.phase!=='caught'&&this.alpha>=.45;}
+  catch(held=false){if(!this.canCatch())return false;this.catches++;this.held=held;this.alpha=1;this.enter('caught',1200);return true;}
+  release(){this.held=false;}
+  pose(width,height){return{x:this.x*width-this.coverFace*26*this.coverAmount,y:this.y*height};}
+};
+globalThis.CatGamerOptions={
+  noticeVersion:'2026-12-01.1',durations:[.5,1,2,3,5,10,15,20,30],scales:[.65,1,1.45],
+  normalize(s={}){return{toy:['mouse','fish','bug'].includes(s.toy)?s.toy:'mouse',pace:['gentle','burst'].includes(s.pace)?s.pace:s.speed===1?'gentle':'burst',pattern:['hunt','continuous'].includes(s.pattern)?s.pattern:'hunt',sound:['off','rustle','both'].includes(s.sound)?s.sound:'both',catchSound:['feather','bell','random'].includes(s.catchSound)?s.catchSound:'random',palette:['blue','yellow','gray'].includes(s.palette)?s.palette:'yellow',duration:this.durations.includes(s.duration)?s.duration:2,size:[1,2,3].includes(s.size)?s.size:2,count:[1,2,3,4,5].includes(s.count)?s.count:1,haptics:[0,1,2].includes(s.haptics)?s.haptics:1};},
+  longSession(duration){return duration>3;}
+};
+globalThis.CatGamerUsage=class {
+  constructor(release=CatGamerRelease,revision=CatGamerOptions.noticeVersion){
+    this.key=release.build+':'+release.version+':'+revision;this.skip=false;this.accepted=false;
+  }
+  restore(saved={}){this.skip=saved.usageNoticeSkip===this.key;this.accepted=this.accepted||this.skip;}
+  acknowledge(skip){this.accepted=true;this.skip=skip===true;}
+  savedValue(){return this.skip?this.key:null;}
+};
+globalThis.CatHuntSwarm=class {
+  constructor(options={}){
+    const p=CatGamerOptions.normalize(options);this.size=p.size;this.contacts=new Map();
+    this.items=Array.from({length:p.count},(_,index)=>{
+      const e=new CatHuntEngine({...p,random:options.random||Math.random,reduced:!!options.reduced});
+      if(p.pattern==='hunt'){
+        const hole=e.holes[index%2];e.x=hole.x;e.y=hole.y;e.cover={...hole};e.origin={...hole};e.from={x:e.x,y:e.y};e.to={...e.from};e.face=index%2?-1:1;e.coverFace=e.face;e.heading=index%2?Math.PI:0;e.duration=450+index*310;
+      }else{
+        const angle=index*Math.PI*2/p.count;e.x=p.count===1?.3:.5+Math.cos(angle)*.23;e.y=p.count===1?.55:.5+Math.sin(angle)*.22;e.cruise();
+      }
+      return e;
+    });
+  }
+  get catches(){return this.items.reduce((sum,e)=>sum+e.catches,0);}
+  scale(width,height){return CatGamerOptions.scales[this.size-1]*Math.min(1,width/640,height/420);}
+  radius(width,height){return Math.max(28,68*this.scale(width,height));}
+  update(dt){this.items.forEach(e=>e.update(dt));return this;}
+  press(x,y,width,height,pointer){
+    if(this.contacts.has(pointer))return null;
+    const radius=this.radius(width,height),hits=this.items.map((e,index)=>{const p=e.pose(width,height);return{e,index,distance:Math.hypot(x-p.x,y-p.y)};}).filter(hit=>hit.distance<=radius&&(hit.e.canCatch()||hit.e.phase==='caught'&&hit.e.held)).sort((a,b)=>a.distance-b.distance||b.index-a.index);
+    if(!hits.length)return null;
+    const {e,index}=hits[0],fresh=e.catch(true);
+    if(!fresh&&e.phase!=='caught')return null;
+    e.held=true;this.contacts.set(pointer,index);return{index,fresh};
+  }
+  catchIndex(index){const e=this.items[index];return !!e&&e.catch(false);}
+  releasePointer(pointer){const index=this.contacts.get(pointer);this.contacts.delete(pointer);if(index!==undefined&&![...this.contacts.values()].includes(index))this.items[index].release();}
+  releaseAll(){this.contacts.clear();this.items.forEach(e=>e.release());}
+};
+globalThis.CatGamerAudio=class {
+  constructor(context,random=Math.random){this.context=context;this.random=random;this.sources=new Map();this.groups=new Set();this.lastCatch=-10000;this.lastPrey=-10000;this.master=context.createGain();this.master.gain.value=.32;this.master.connect(context.destination);}
+  rand(a,b){return a+(b-a)*Math.max(0,Math.min(1,this.random()));}
+  nextDelay(toy){return toy==='fish'?this.rand(4000,8000):toy==='bug'?this.rand(3500,7000):this.rand(3000,6500);}
+  group(){const group={bus:this.context.createGain(),pending:0};group.bus.connect(this.master);this.groups.add(group);return group;}
+  connect(source,nodes,group,start,stop){
+    group.pending++;this.sources.set(source,{nodes,group});source.onended=()=>{this.sources.delete(source);try{source.disconnect();nodes.forEach(n=>n.disconnect());}catch(_){}if(--group.pending===0){try{group.bus.disconnect();}catch(_){}this.groups.delete(group);}};source.start(start);source.stop(stop);
+  }
+  envelope(gain,start,duration,peak){gain.gain.setValueAtTime(0,start);gain.gain.linearRampToValueAtTime(peak,start+Math.min(.012,duration*.15));gain.gain.exponentialRampToValueAtTime(.0001,start+duration);}
+  tone(group,start,duration,from,to,peak,type='sine'){
+    const source=this.context.createOscillator(),gain=this.context.createGain();source.type=type;source.frequency.setValueAtTime(from,start);source.frequency.exponentialRampToValueAtTime(to,start+duration*.9);this.envelope(gain,start,duration,peak);source.connect(gain);gain.connect(group.bus);this.connect(source,[gain],group,start,start+duration+.01);
+  }
+  noise(group,start,duration,frequency,peak,flutter=30){
+    const context=this.context,buffer=context.createBuffer(1,Math.ceil(context.sampleRate*duration),context.sampleRate),data=buffer.getChannelData(0);
+    for(let i=0;i<data.length;i++)data[i]=(Math.random()*2-1)*(.32+.68*Math.sin(i/context.sampleRate*Math.PI*flutter)**2);
+    const source=context.createBufferSource(),filter=context.createBiquadFilter(),gain=context.createGain();source.buffer=buffer;filter.type='bandpass';filter.frequency.value=frequency;filter.Q.value=.65;this.envelope(gain,start,duration,peak);source.connect(filter);filter.connect(gain);gain.connect(group.bus);this.connect(source,[filter,gain],group,start,start+duration+.01);
+  }
+  playPrey(toy){
+    const now=this.context.currentTime;if(this.context.state!=='running'||now-this.lastPrey<1.5||now-this.lastCatch<.8)return false;
+    this.stopAll();this.lastPrey=now;const group=this.group(),pitch=this.rand(.88,1.12);
+    if(toy==='fish'){this.tone(group,now,.14,480*pitch,220*pitch,.075);this.tone(group,now+this.rand(.10,.16),.12,350*pitch,180*pitch,.05);}
+    else if(toy==='bug'){this.noise(group,now,this.rand(.14,.21),this.rand(800,1200),.11,42);this.tone(group,now+.03,.035,1650*pitch,1100*pitch,.018);}
+    else{this.tone(group,now,.085,1250*pitch,720*pitch,.075,'triangle');this.tone(group,now+this.rand(.09,.14),.075,1020*pitch,650*pitch,.055,'triangle');this.noise(group,now,.11,1400,.025,24);}
+    return true;
+  }
+  playCatch(choice='random'){
+    const now=this.context.currentTime;if(this.context.state!=='running'||now-this.lastCatch<.35)return false;
+    this.stopAll();this.lastCatch=now;const group=this.group(),kind=choice==='random'?['feather','bell','rattle'][Math.min(2,Math.floor(this.rand(0,3)))]:choice;
+    if(kind==='bell'){const pitch=this.rand(.94,1.06);this.tone(group,now,.27,1240*pitch,1200*pitch,.07);this.tone(group,now,.21,1980*pitch,1930*pitch,.032);this.tone(group,now,.15,3060*pitch,3000*pitch,.009);}
+    else if(kind==='rattle'){this.noise(group,now,.105,1900,.15,55);this.noise(group,now+.09,.09,1250,.12,48);}
+    else{this.noise(group,now,.25,this.rand(1400,1850),.15,42);this.noise(group,now+.12,.10,2200,.045,30);}
+    return true;
+  }
+  stopAll(){for(const[source,{nodes}]of this.sources){source.onended=null;try{source.stop(this.context.currentTime);}catch(_){}try{source.disconnect();nodes.forEach(n=>n.disconnect());}catch(_){}}this.sources.clear();for(const group of this.groups){try{group.bus.disconnect();}catch(_){}}this.groups.clear();}
+};
+</script>
+<script>
+(() => {
+ const i18n=globalThis.CatGamerI18n,t=i18n?.t||((text)=>text);
+ const root=document.getElementById('cg-hunt'),q=s=>root.querySelector(s),qa=s=>[...root.querySelectorAll(s)];
+ i18n?.apply(root);
+ const titles={mouse:t('洞洞小鼠 · 捉迷藏'),fish:t('池塘小鱼 · 游游停停'),bug:t('慢行甲虫 · 走走看看')};
+ const soundNames={off:t('静音'),rustle:t('猎物拟音'),both:t('拟音＋抓住')},patternNames={hunt:t('短跑躲藏'),continuous:t('持续移动')},paletteNames={blue:t('浅底蓝色'),yellow:t('深底浅黄'),gray:t('浅底深灰')};
+ const palettes={blue:{stage:'#e8e7de',target:'#245f9d',detail:'#f0f4ed',accent:'#9cb9d3',hole:'#b3b7ae',ring:'#cdd0c6',stone:'#d6d9cf',feedback:'#245f9d'},yellow:{stage:'#26323b',target:'#e6cb68',detail:'#27333c',accent:'#a88e36',hole:'#16232c',ring:'#3c4a53',stone:'#485760',feedback:'#e6cb68'},gray:{stage:'#e8e7de',target:'#3b4654',detail:'#f0f1eb',accent:'#8e99a5',hole:'#b3b7ae',ring:'#cdd0c6',stone:'#d6d9cf',feedback:'#3b4654'}};
+ let prefs=CatGamerOptions.normalize(),outcomes=[],lastTrial=null,engine=null,frame=0,running=false,paused=false,lastFrame=0,elapsed=0,holdTimer=0,nextCallAt=0,lastTap=-9999,ctxAudio=null,audioBank=null,audioReady=false,auditionTimer=0,listenTimer=0,usageOrigin='first';
+ let colors={},pulses=[],view={width:600,height:430};const sceneCache=new Map(),hitButtons=qa('[data-hit]');
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,usage=new CatGamerUsage();
+ function persist(){window.openai?.setWidgetState?.({modelContent:{catgamer:{...prefs,lastObservation:outcomes,lastTrial,usageNoticeSkip:usage.savedValue()}},privateContent:null})?.catch(()=>{});}
+ function appState(){return {running,paused,notice:!q('[data-usage]').hidden,ended:!q('[data-end]').hidden,settings:!q('[data-settings]').hidden};}
+ function notifyState(action){window.dispatchEvent(new CustomEvent('catgamer:state',{detail:{...appState(),action}}));}
+ function restore(state){const s=state?.modelContent?.catgamer;if(!s)return;prefs=CatGamerOptions.normalize(s);usage.restore(s);outcomes=Array.isArray(s.lastObservation)?s.lastObservation.filter(x=>['approach','paw','uninterested'].includes(x)):[];if(s.lastTrial&&patternNames[s.lastTrial.pattern])lastTrial=s.lastTrial;}
+ function readColors(){const style=getComputedStyle(root);const probe=document.createElement('span');probe.hidden=true;root.appendChild(probe);['stage','hole','ring','stone','ink','green','mouse','pink','eye','fish','bug','paper'].forEach(key=>{probe.style.color=style.getPropertyValue('--cg-'+key);colors[key]=getComputedStyle(probe).color;});probe.remove();const p=palettes[prefs.palette];Object.assign(colors,{stage:p.stage,hole:p.hole,ring:p.ring,stone:p.stone,mouse:p.target,fish:p.target,bug:p.target,pink:p.accent,eye:p.detail,detail:p.detail,target:p.target,fin:p.accent,feedback:p.feedback,shadow:'#14202b'});root.style.setProperty('--cg-play-bg',p.stage);q('.cg-scene').style.background=p.stage;}
+ function fit(canvas,w,h){const ratio=Math.min(devicePixelRatio||1,2);if(canvas.width!==Math.round(w*ratio)||canvas.height!==Math.round(h*ratio)){canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);}const c=canvas.getContext('2d');c.setTransform(ratio,0,0,ratio,0,0);return c;}
+ function ellipse(c,x,y,rx,ry,fill){c.beginPath();c.ellipse(x,y,rx,ry,0,0,Math.PI*2);c.fillStyle=fill;c.fill();}
+ function mix(color,toward,amount){const parse=s=>s.startsWith('#')?s.slice(1).match(/../g).map(v=>parseInt(v,16)):s.match(/[\d.]+/g).slice(0,3).map(Number);const a=parse(color),b=parse(toward);return 'rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*amount)).join(',')+')';}
+ function shading(c,x0,y0,x1,y1,color){const g=c.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,mix(color,'#ffffff',.075));g.addColorStop(.52,color);g.addColorStop(1,mix(color,'#14202b',.12));return g;}
+ function pen(c,color,width=1){c.strokeStyle=color;c.lineWidth=width;c.lineJoin='round';c.lineCap='round';}
+ function marks(c,lines,color,opacity=.45,width=.7){c.save();c.globalAlpha*=opacity;pen(c,color,width);for(const [x,y,dx,dy] of lines){c.beginPath();c.moveTo(x,y);c.lineTo(x+dx,y+dy);c.stroke();}c.restore();}
+ function creature(c,toy,x,y,size,face=1,alpha=1,caught=false,wiggle=0){
+   c.save();c.translate(x,y);c.scale(size*face,size);c.globalAlpha=alpha;
+   const outline=mix(colors.target,colors.shadow,.6),soft=mix(colors.target,colors.detail,.22);
+   pen(c,outline,1.2);
+   if(toy==='mouse'){
+     pen(c,soft,3);c.beginPath();c.moveTo(-30,15);c.bezierCurveTo(-65,34+wiggle,-70,-8+wiggle,-48,-7+wiggle);c.stroke();
+     ellipse(c,-3,-21,12,13,soft);ellipse(c,1,4,38,25,colors.target);
+     c.fillStyle=colors.target;c.beginPath();c.moveTo(15,-14);c.quadraticCurveTo(42,-15,54,4);c.quadraticCurveTo(56,11,43,15);c.quadraticCurveTo(22,26,7,18);c.fill();
+     ellipse(c,18,-18,14,16,colors.target);ellipse(c,18,-18,8,9,soft);
+     ellipse(c,39,-1,3,3.5,outline);ellipse(c,40,-2,.9,.9,colors.detail);ellipse(c,54,7,3,2.5,outline);
+     c.save();c.globalAlpha*=.65;ellipse(c,40,10,4,2,soft);c.restore();
+     pen(c,outline,1);c.beginPath();c.moveTo(47,11);c.quadraticCurveTo(43,15,39,13);c.moveTo(47,9);c.lineTo(62,7);c.moveTo(46,12);c.lineTo(60,17);c.stroke();
+     ellipse(c,-15,27,7,3,soft);ellipse(c,22,23,6,3,soft);
+   }else if(toy==='fish'){
+     c.fillStyle=soft;c.beginPath();c.moveTo(-27,0);c.quadraticCurveTo(-48,-23-wiggle,-57,-22-wiggle);c.quadraticCurveTo(-53,0,-57,22+wiggle);c.quadraticCurveTo(-44,22+wiggle,-27,0);c.fill();
+     c.beginPath();c.moveTo(-4,-14);c.quadraticCurveTo(6,-40,21,-21);c.lineTo(25,-10);c.fill();
+     c.beginPath();c.moveTo(-1,15);c.quadraticCurveTo(10,37,24,19);c.lineTo(22,11);c.fill();
+     ellipse(c,4,0,38,24,colors.target);pen(c,outline,1.2);c.beginPath();c.moveTo(14,-14);c.quadraticCurveTo(6,0,15,16);c.stroke();
+     c.save();c.globalAlpha*=.65;ellipse(c,-5,-3,7,3,soft);ellipse(c,-11,8,5,2.5,soft);c.restore();
+     ellipse(c,29,-5,3.3,3.6,outline);ellipse(c,30,-6,1,1,colors.detail);
+     pen(c,outline,1.2);c.beginPath();c.moveTo(37,7);c.quadraticCurveTo(41,9,44,5);c.stroke();
+   }else{
+     pen(c,soft,2.8);for(const side of [-1,1])for(const[dy,knee,end]of[[-14,-16,-22],[0,2,4],[15,22,29]]){c.beginPath();c.moveTo(side*16,dy);c.quadraticCurveTo(side*28,knee,side*34,end);c.stroke();}
+     c.beginPath();c.moveTo(-7,-31);c.quadraticCurveTo(-11,-42,-17,-44);c.moveTo(7,-31);c.quadraticCurveTo(11,-42,17,-44);c.stroke();
+     ellipse(c,0,-25,13,12,soft);ellipse(c,0,4,25,31,colors.target);
+     pen(c,outline,1.2);c.beginPath();c.moveTo(0,-23);c.lineTo(0,32);c.stroke();
+     c.save();c.globalAlpha*=.5;for(const[dx,dy,r]of[[-11,-8,4],[-13,10,5],[12,1,5],[10,21,4]])ellipse(c,dx,dy,r,r,outline);c.restore();
+     ellipse(c,-5,-29,2.2,2.5,outline);ellipse(c,5,-29,2.2,2.5,outline);
+   }
+   if(caught){c.save();c.globalAlpha*=.35;pen(c,colors.feedback,1.4);c.beginPath();c.ellipse(0,1,65,48,0,.1,Math.PI*1.95);c.stroke();c.restore();}
+   c.restore();
+ }
+ function opening(c,x,y,scale=1){c.save();c.translate(x,y);c.scale(scale,scale);c.fillStyle=mix(colors.hole,colors.shadow,.15);pen(c,mix(colors.hole,colors.shadow,.32),.8);c.beginPath();c.moveTo(-39,9);c.bezierCurveTo(-43,-3,-34,-20,-18,-24);c.bezierCurveTo(-4,-29,15,-25,27,-18);c.bezierCurveTo(38,-12,43,0,38,15);c.bezierCurveTo(17,25,-15,26,-39,9);c.closePath();c.fill();c.stroke();c.restore();}
+ function leaf(c,x,y,length,rotation,color){c.save();c.translate(x,y);c.rotate(rotation);c.fillStyle=color;const outline=mix(color,colors.hole,.25);pen(c,outline,.65);c.beginPath();c.moveTo(0,5);c.bezierCurveTo(-length*.36,-length*.12,-length*.42,-length*.4,-length*.28,-length*.57);c.lineTo(-length*.27,-length*.68);c.bezierCurveTo(-length*.08,-length*.8,-length*.1,-length*.94,length*.035,-length);c.bezierCurveTo(length*.15,-length*.76,length*.45,-length*.48,length*.27,-length*.24);c.quadraticCurveTo(length*.19,-length*.07,0,5);c.closePath();c.fill();c.stroke();c.beginPath();c.moveTo(0,10);c.bezierCurveTo(-length*.04,-length*.2,length*.02,-length*.58,length*.035,-length*.91);c.stroke();c.save();c.globalAlpha*=.55;for(let i=1;i<5;i++){const cy=-length*i*.155;c.beginPath();c.moveTo(0,cy);c.lineTo(-length*(.19-i*.025),cy-length*.12);c.moveTo(0,cy);c.lineTo(length*(.22-i*.025),cy-length*.1);c.stroke();}c.restore();c.restore();}
+ function habitat(c,x,y,w,toy){
+   const scale=Math.min(1,w/440);c.save();c.translate(x,y);c.scale(scale,scale);
+   const stone=mix(colors.stone,colors.stage,.36),line=mix(colors.ring,colors.stage,.35);pen(c,line,1.3);
+   if(toy==='fish'){
+     ellipse(c,0,11,68,34,mix(colors.hole,colors.stage,.65));
+     c.beginPath();c.ellipse(0,17,77,35,0,.2,2.9);c.stroke();
+     c.fillStyle=stone;c.beginPath();c.moveTo(-54,7);c.quadraticCurveTo(-60,-35,-19,-37);c.quadraticCurveTo(15,-35,20,-10);c.lineTo(-10,-9);c.closePath();c.fill();
+     ellipse(c,43,2,20,15,stone);
+   }else{
+     c.fillStyle=stone;c.beginPath();c.moveTo(-58,20);c.bezierCurveTo(-68,-14,-32,-46,1,-38);c.bezierCurveTo(36,-44,65,-16,57,21);c.quadraticCurveTo(0,38,-58,20);c.fill();
+     if(toy==='bug'){leaf(c,-43,12,55,-.6,colors.ring);leaf(c,44,15,43,.7,stone);}
+     else{ellipse(c,58,28,13,6,stone);ellipse(c,-57,31,8,4,stone);}
+   }
+   opening(c,0,3,.91);c.restore();
+ }
+ function paintField(c,w,h,toy,preview=false){
+   c.fillStyle=colors.stage;c.fillRect(0,0,w,h);
+   for(const[nx,ny]of[[.13,.67],[.87,.32]])habitat(c,nx*w,ny*h,w,toy);
+ }
+ function field(c,w,h,toy,preview=false){const key=[prefs.palette,toy,w,h,preview,'ink'].join(':');let cached=sceneCache.get(key);if(!cached){const layer=document.createElement('canvas'),lc=fit(layer,w,h);paintField(lc,w,h,toy,preview);cached=layer;sceneCache.set(key,cached);if(sceneCache.size>6)sceneCache.delete(sceneCache.keys().next().value);}c.clearRect(0,0,w,h);c.drawImage(cached,0,0,w,h);}
+ function previews(){readColors();const canvas=q('[data-preview]'),w=canvas.clientWidth||640,h=canvas.clientHeight||326,c=fit(canvas,w,h);field(c,w,h,prefs.toy,true);const scale=CatGamerOptions.scales[prefs.size-1]*(prefs.count===1?Math.min(1.65,w/330,h/220):Math.min(1.2,w/600,h/400));for(let i=0;i<prefs.count;i++){const angle=i*Math.PI*2/prefs.count+.5,x=prefs.count===1?.53:.5+Math.cos(angle)*.25,y=prefs.count===1?.51:.5+Math.sin(angle)*.22;creature(c,prefs.toy,w*x,h*y,scale,i%2?-1:1);}}
+ function occlude(c,w,h,prey){if(prey.coverAmount<=0||prey.phase==='caught')return;c.save();c.globalAlpha=prey.coverAmount;opening(c,prey.cover.x*w,prey.cover.y*h,Math.min(1,w/400));c.restore();}
+ function durationNotice(){const long=CatGamerOptions.longSession(prefs.duration),note=q('[data-duration-note]');note.dataset.long=String(long);note.textContent=long?t('时间有些长，记得中途休息。建议每次 1–2 分钟。'):t('建议每次 1–2 分钟。');}
+ function hasHaptics(){try{return window.CatGamerNative?.hasVibration?window.CatGamerNative.hasVibration():typeof navigator.vibrate==='function';}catch(_){return false;}}
+ function haptic(level,preview=false){if(!level)return false;try{if(window.CatGamerNative){if(preview)window.CatGamerNative.previewFeedback(level);else window.CatGamerNative.catchFeedback(level);return hasHaptics();}return !!navigator.vibrate?.(level===1?25:40);}catch(_){return false;}}
+ function stopFeedback(){clearTimeout(auditionTimer);audioBank?.stopAll();try{if(window.CatGamerNative?.stopFeedback)window.CatGamerNative.stopFeedback();else navigator.vibrate?.(0);}catch(_){}}
+ function render(){
+   q('[data-app-version]').textContent='v'+CatGamerRelease.version;
+   qa('[data-toy]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.toy===prefs.toy)));
+   qa('[data-pace]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.pace===prefs.pace)));
+   qa('[data-pattern]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.pattern===prefs.pattern)));
+   qa('[data-sound]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.sound===prefs.sound)));
+   qa('[data-palette]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.palette===prefs.palette)));
+   ['size','count','haptics'].forEach(key=>qa('[data-'+key+']').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset[key])===prefs[key]))));
+   qa('[data-catch-sound]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.catchSound===prefs.catchSound)));
+   q('[data-preview-caption]').textContent=prefs.pattern==='hunt'?t('跑跑 · 躲躲'):t('游游 · 追追');q('[data-preview]').setAttribute('aria-label',t('{count} 只{toy}场景预览',{count:prefs.count,toy:titles[prefs.toy]}));q('[data-duration]').value=prefs.duration;
+   q('[data-listen]').disabled=prefs.sound==='off';
+   q('[data-catch-listen]').disabled=prefs.sound!=='both';
+   const supported=hasHaptics();q('[data-haptic-test]').disabled=!prefs.haptics||!supported;q('[data-haptic-note]').textContent=supported?'':t('这台设备不支持震动。');
+   qa('[data-haptics]').forEach(b=>b.disabled=!supported&&Number(b.dataset.haptics)!==0);
+   if(!supported)qa('[data-haptics]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.haptics)===0)));
+   durationNotice();
+   if(engine)engine.items.forEach(prey=>{prey.toy=prefs.toy;prey.pace=prefs.pace;});
+   previews();
+ }
+ async function unlockAudio(){
+   const AudioCtor=window.AudioContext||window.webkitAudioContext;
+   if(!AudioCtor){q('[data-audio-note]').textContent=t('当前预览无法播放声音');return false;}
+   try{if(!ctxAudio||ctxAudio.state==='closed'){ctxAudio=new AudioCtor();audioBank=new CatGamerAudio(ctxAudio);}if(ctxAudio.state==='suspended')await ctxAudio.resume();audioReady=ctxAudio.state==='running';return audioReady;}catch(e){q('[data-audio-note]').textContent=t('声音未能开启，可以继续静音试玩');return false;}
+ }
+ function noise(kind='prey'){
+   if(!audioBank||!audioReady||prefs.sound==='off'||document.hidden||kind==='tap'&&prefs.sound!=='both')return false;
+   try{return kind==='tap'?audioBank.playCatch(prefs.catchSound):audioBank.playPrey(prefs.toy);}catch(_){return false;}
+ }
+ function draw(now){
+   const canvas=q('[data-play]'),arena=q('[data-arena]');view={width:arena.clientWidth,height:arena.clientHeight};if(!view.width||!view.height)return;
+   const c=fit(canvas,view.width,view.height);field(c,view.width,view.height,prefs.toy);
+   const size=engine.scale(view.width,view.height),radius=engine.radius(view.width,view.height);
+   engine.items.forEach((prey,index)=>{
+     const {x,y}=prey.pose(view.width,view.height),caught=prey.phase==='caught',wiggle=prey.phase==='tucked'&&!reduced?Math.sin(prey.time/170)*3:0,press=caught&&!reduced?1-.08*Math.sin(Math.PI*Math.min(1,prey.time/300)):1;
+     creature(c,prefs.toy,x,y,size*press,prey.face,prey.alpha,caught,wiggle);occlude(c,view.width,view.height,prey);
+     const hit=hitButtons[index];hit.hidden=!prey.canCatch();hit.style.width=hit.style.height=radius*2+'px';hit.style.left=x-radius+'px';hit.style.top=y-radius+'px';
+   });
+   hitButtons.slice(engine.items.length).forEach(hit=>hit.hidden=true);
+   pulses=pulses.filter(p=>now-p.at<650);
+   pulses.forEach(p=>{const t=(now-p.at)/650;c.strokeStyle=colors.feedback;c.lineWidth=2;c.globalAlpha=(1-t)*.5;c.beginPath();c.arc(p.x,p.y,p.radius*(reduced?1:1+t*.6),0,Math.PI*2);c.stroke();c.globalAlpha=1;});
+ }
+ function loop(now){
+   if(!running||paused)return;const dt=Math.min(100,now-lastFrame);lastFrame=now;elapsed+=dt;engine.update(dt);
+   const left=Math.max(0,prefs.duration*60-Math.floor(elapsed/1000));q('[data-timer]').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
+   if(!left){finish();return;}
+   if(prefs.sound!=='off'&&now>=nextCallAt){const visible=engine.items.some(prey=>prey.canCatch());if(visible){noise();nextCallAt=now+(audioBank?.nextDelay(prefs.toy)||5000);}else nextCallAt=now+300;}
+   draw(now);frame=requestAnimationFrame(loop);
+ }
+ function start(){
+   stopFeedback();clearTimeout(listenTimer);q('[data-audio-note]').textContent='';
+   q('[data-home]').hidden=true;q('[data-settings]').hidden=true;q('[data-end]').hidden=true;q('[data-game]').hidden=false;q('[data-pause]').hidden=true;
+   readColors();engine=new CatHuntSwarm({...prefs,reduced});elapsed=0;pulses=[];outcomes=[];running=true;paused=false;lastTap=-9999;lastFrame=performance.now();nextCallAt=lastFrame+1200+Math.random()*1200;
+   q('[data-announcement]').textContent=t('互动已开始');hitButtons.forEach((hit,index)=>hit.setAttribute('aria-label',t('触碰{toy} {number}',{toy:titles[prefs.toy].split(' · ')[0],number:index+1})));q('[data-timer]').textContent=Math.floor(prefs.duration)+':'+String(Math.round(prefs.duration%1*60)).padStart(2,'0');
+   if(prefs.sound!=='off')unlockAudio();frame=requestAnimationFrame(loop);persist();notifyState('start');
+ }
+ function pause(){if(!running||paused)return;paused=true;engine.releaseAll();stopFeedback();cancelAnimationFrame(frame);q('[data-pause]').hidden=false;q('[data-announcement]').textContent=t('互动已暂停');cancelHold();notifyState('pause');}
+ function resume(){if(!running||!paused)return;q('[data-pause]').hidden=true;paused=false;lastFrame=performance.now();nextCallAt=lastFrame+1500+Math.random()*2000;if(prefs.sound!=='off')unlockAudio();frame=requestAnimationFrame(loop);notifyState('resume');}
+ function finish(){running=false;paused=false;engine?.releaseAll();stopFeedback();cancelAnimationFrame(frame);cancelHold();q('[data-game]').hidden=true;q('[data-pause]').hidden=true;q('[data-end]').hidden=false;lastTrial={...prefs,seconds:Math.round(elapsed/1000),touches:engine?.catches||0};q('[data-announcement]').textContent=t('本次互动结束');render();persist();notifyState('finish');}
+ function captureFeedback(index){const now=performance.now(),point=engine.items[index].pose(view.width,view.height);pulses.push({...point,radius:engine.radius(view.width,view.height)*.72,at:now});if(pulses.length>12)pulses.shift();if(now-lastTap>=350){if(prefs.sound==='both')noise('tap');haptic(prefs.haptics);lastTap=now;nextCallAt=now+(audioBank?.nextDelay(prefs.toy)||5000);}draw(now);}
+ function cancelHold(){clearTimeout(holdTimer);q('[data-hold]').classList.remove('cg-held');}
+ function settingsTab(name){stopFeedback();qa('[data-settings-tab]').forEach(b=>{const active=b.dataset.settingsTab===name;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;});qa('[data-settings-panel]').forEach(panel=>panel.hidden=panel.dataset.settingsPanel!==name);q('[data-settings-scroll]').scrollTop=0;}
+ function settingsScreen(open){stopFeedback();q('[data-settings]').hidden=!open;q('[data-home]').hidden=open;render();if(open){q('[data-settings]').scrollTop=0;q('[data-settings-scroll]').scrollTop=0;}notifyState('settings');}
+ function showUsage(origin='settings'){
+   usageOrigin=origin;stopFeedback();if(running&&!paused)pause();
+   qa('.cg-tablet > section').forEach(section=>{if(section!==q('[data-usage]')){section.inert=true;section.setAttribute('aria-hidden','true');}});
+   q('[data-usage]').hidden=false;q('[data-usage-decline]').hidden=origin!=='first';q('[data-usage-accept]').textContent=origin==='first'?t('知道啦'):t('返回设置');q('[data-usage-details]').open=false;q('[data-usage-skip]').checked=usage.skip;
+   q('[data-usage-scroll]').scrollTop=0;q('[data-usage-scroll]').focus({preventScroll:true});notifyState('notice');
+ }
+ function dismissUsage(acknowledge=false){
+   if(q('[data-usage]').hidden)return;
+   if(acknowledge){usage.acknowledge(q('[data-usage-skip]').checked);persist();}
+   q('[data-usage]').hidden=true;notifyState('notice');
+   qa('.cg-tablet > section').forEach(section=>{if(section!==q('[data-usage]')){section.inert=false;section.removeAttribute('aria-hidden');}});
+   if(usageOrigin==='first'&&!acknowledge&&window.CatGamerNative?.exitApp){window.CatGamerNative.exitApp();return;}
+   q(usageOrigin==='settings'?'[data-usage-open]':'[data-start]').focus({preventScroll:true});
+ }
+ q('[data-usage-open]').addEventListener('click',()=>showUsage('settings'));
+ q('[data-usage-accept]').addEventListener('click',()=>dismissUsage(true));
+ q('[data-usage-decline]').addEventListener('click',()=>dismissUsage(false));
+ q('[data-start]').addEventListener('click',e=>{if(!usage.accepted||!q('[data-usage]').hidden){e.preventDefault();e.stopImmediatePropagation();showUsage(usage.accepted?'settings':'first');}},true);
+ document.addEventListener('keydown',e=>{
+   if(q('[data-usage]').hidden)return;
+   if(e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();dismissUsage(false);}
+   if(e.key==='Tab'){const focusable=[...q('[data-usage]').querySelectorAll('[tabindex="0"],summary,input,button')].filter(el=>!el.hidden),i=focusable.indexOf(document.activeElement),next=i<0?(e.shiftKey?focusable.length-1:0):(i+(e.shiftKey?-1:1)+focusable.length)%focusable.length;e.preventDefault();focusable[next].focus();}
+ },true);
+ qa('[data-settings-tab]').forEach((b,index)=>{b.addEventListener('click',()=>settingsTab(b.dataset.settingsTab));b.addEventListener('keydown',e=>{const tabs=qa('[data-settings-tab]');let target;if(e.key==='ArrowRight')target=tabs[(index+1)%tabs.length];else if(e.key==='ArrowLeft')target=tabs[(index+tabs.length-1)%tabs.length];else if(e.key==='Home')target=tabs[0];else if(e.key==='End')target=tabs[tabs.length-1];if(target){e.preventDefault();settingsTab(target.dataset.settingsTab);target.focus();}});});
+ q('[data-settings-open]').addEventListener('click',()=>settingsScreen(true));
+ q('[data-settings-close]').addEventListener('click',()=>settingsScreen(false));
+ q('[data-settings-done]').addEventListener('click',()=>settingsScreen(false));
+ qa('[data-toy]').forEach(b=>b.addEventListener('click',()=>{prefs.toy=b.dataset.toy;render();persist();}));
+ qa('[data-pace]').forEach(b=>b.addEventListener('click',()=>{prefs.pace=b.dataset.pace;render();persist();}));
+ qa('[data-pattern]').forEach(b=>b.addEventListener('click',()=>{prefs.pattern=b.dataset.pattern;render();persist();}));
+ qa('[data-palette]').forEach(b=>b.addEventListener('click',()=>{prefs.palette=b.dataset.palette;render();persist();}));
+ qa('[data-sound]').forEach(b=>b.addEventListener('click',()=>{stopFeedback();prefs.sound=b.dataset.sound;clearTimeout(listenTimer);q('[data-audio-note]').textContent='';render();persist();}));
+ qa('[data-catch-sound]').forEach(b=>b.addEventListener('click',()=>{stopFeedback();prefs.catchSound=b.dataset.catchSound;render();persist();}));
+ ['size','count','haptics'].forEach(key=>qa('[data-'+key+']').forEach(b=>b.addEventListener('click',()=>{prefs=CatGamerOptions.normalize({...prefs,[key]:Number(b.dataset[key])});if(key==='haptics'&&!prefs.haptics)stopFeedback();render();persist();})));
+ q('[data-duration]').addEventListener('change',e=>{prefs=CatGamerOptions.normalize({...prefs,duration:Number(e.target.value)});durationNotice();persist();});
+ q('[data-haptic-test]').addEventListener('click',()=>{if(!haptic(prefs.haptics,true))q('[data-haptic-note]').textContent=t('当前设备未响应震动，仍有动画与声音反馈。');});
+ q('[data-listen]').addEventListener('click',async()=>{if(prefs.sound==='off')return;clearTimeout(auditionTimer);clearTimeout(listenTimer);q('[data-audio-note]').textContent=t('试听前，请先调低设备音量');if(await unlockAudio()){noise();if(prefs.sound==='both')auditionTimer=setTimeout(()=>noise('tap'),460);listenTimer=setTimeout(()=>{q('[data-audio-note]').textContent='';},2300);}});
+ q('[data-catch-listen]').addEventListener('click',async()=>{if(prefs.sound!=='both')return;stopFeedback();clearTimeout(listenTimer);q('[data-audio-note]').textContent=t('试听前，请先调低设备音量');if(await unlockAudio()){noise('tap');listenTimer=setTimeout(()=>{q('[data-audio-note]').textContent='';},2300);}});
+ q('[data-start]').addEventListener('click',start);q('[data-resume]').addEventListener('click',resume);q('[data-finish]').addEventListener('click',finish);
+ q('[data-arena]').addEventListener('pointerdown',e=>{if(!running||paused||!engine)return;e.preventDefault();const bounds=q('[data-play]').getBoundingClientRect();view={width:bounds.width,height:bounds.height};const hit=engine.press(e.clientX-bounds.left,e.clientY-bounds.top,view.width,view.height,e.pointerId);if(hit){try{q('[data-arena]').setPointerCapture(e.pointerId);}catch(_){}if(hit.fresh)captureFeedback(hit.index);}});
+ ['pointerup','pointercancel'].forEach(name=>document.addEventListener(name,e=>engine?.releasePointer(e.pointerId),true));
+ q('[data-arena]').addEventListener('lostpointercapture',e=>engine?.releasePointer(e.pointerId));
+ hitButtons.forEach((hit,index)=>hit.addEventListener('click',e=>{if(e.detail===0&&running&&!paused&&engine?.catchIndex(index))captureFeedback(index);}));
+ const hold=q('[data-hold]');hold.addEventListener('pointerdown',e=>{e.preventDefault();hold.setPointerCapture(e.pointerId);hold.classList.add('cg-held');holdTimer=setTimeout(pause,1000);});['pointerup','pointercancel','lostpointercapture'].forEach(name=>hold.addEventListener(name,cancelHold));hold.addEventListener('click',e=>{if(e.detail===0)pause();});
+ q('[data-home-return]').addEventListener('click',()=>{q('[data-end]').hidden=true;q('[data-home]').hidden=false;render();notifyState('home');});
+ root.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!q('[data-settings]').hidden)settingsScreen(false);else if(running){if(paused)resume();else pause();}}});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){pause();clearTimeout(auditionTimer);}});
+ new ResizeObserver(()=>{previews();if(running)draw(performance.now());}).observe(root);
+ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{previews();if(running)draw(performance.now());});
+ window.addEventListener('openai:set_globals',e=>{if(!running&&e.detail?.globals?.widgetState){restore(e.detail.globals.widgetState);render();}});
+ window.CatGamerApp={state:appState,pause,resume,closeSettings:()=>settingsScreen(false),dismissNotice:()=>dismissUsage(false)};
+ restore(window.openai?.widgetState);render();if(!usage.accepted)showUsage('first');
+})();
+</script>

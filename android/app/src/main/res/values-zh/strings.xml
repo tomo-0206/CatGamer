@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="navigation_settings_unavailable">请在平板系统设置中查找三键导航</string>
+    <string name="enable_app_pinning">请在系统设置中开启固定应用</string>
+    <string name="unpin_with_system">系统固定未解除，请使用系统解除方式</string>
+</resources>

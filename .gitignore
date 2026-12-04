@@ -1,0 +1,34 @@
+android/tools/
+android/build/
+android/signing/
+__pycache__/
+
+# Local builds and installation previews
+/artifacts/
+/pwa-site/
+/game/dist/
+/minitool/dist/
+/game/tablet-qr.png
+*.pyc
+.DS_Store
+
+# Signing credentials and local configuration
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Web deployment dependencies and local state
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+coverage/
+*.log
+*.tsbuildinfo

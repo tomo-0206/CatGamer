@@ -1,0 +1,22 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+vm.runInThisContext(fs.readFileSync(__dirname + '/../game/owner-lock.js', 'utf8'));
+const lock = new CatGamerOwnerLock();
+lock.begin(1, 100, 100, 0);
+assert.equal(lock.ready(999), false, 'A short tap must not pause');
+assert.equal(lock.ready(1000), true, 'One second is sufficient without a second step');
+lock.move(1, 114, 100); assert.equal(lock.ready(1001), true);
+lock.move(1, 115, 100); assert.equal(lock.ready(1001), false, 'Moving cancels the hold');
+lock.begin(1, 0, 0, 0); lock.move(2, 0, 0);
+assert.equal(lock.ready(4000), false, 'Another pointer cancels the hold');
+lock.begin(1, 0, 0, 0); lock.cancel();
+assert.equal(lock.ready(99999), false, 'A cancelled hold cannot complete later');
+const page = fs.readFileSync(__dirname + '/build/assets/index.html', 'utf8');
+let scripts = 0;
+for (const match of page.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)) { new vm.Script(match[1]); scripts++; }
+assert.equal(scripts, 7);
+assert.ok(page.includes('connect-src \'none\''));
+assert.ok(!page.includes('data-digit'), 'No numeric challenge is shipped');
+assert.ok(!page.includes('cg-owner-gate'), 'No second owner gate is shipped');
+console.log('PASS: one-second hold, movement/pointer/release cancellation, no numeric challenge, and all 7 packaged scripts.');

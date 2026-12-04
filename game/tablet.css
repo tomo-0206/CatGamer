@@ -1,0 +1,21 @@
+:root { color-scheme: light dark; }
+html,body { margin:0; padding:0; width:100%; height:100%; overflow:hidden; overscroll-behavior:none; }
+body { background:#f7faf7; touch-action:none; -webkit-text-size-adjust:100%; }
+@media(prefers-color-scheme:dark) { body { background:#202b26; } }
+#cg-hunt { padding:0; min-height:var(--tablet-height,100vh); }
+#cg-hunt .cg-tablet { max-width:none; min-height:var(--tablet-height,100vh); border:0; border-radius:0; }
+#cg-hunt .cg-home { height:var(--tablet-height,100vh); min-height:0; overflow:hidden; }
+#cg-hunt .cg-head { padding-top:calc(20px + env(safe-area-inset-top,0px)); padding-left:max(28px,env(safe-area-inset-left,0px)); padding-right:max(28px,env(safe-area-inset-right,0px)); }
+#cg-hunt .cg-toolbar { padding-bottom:calc(24px + env(safe-area-inset-bottom,0px)); }
+#cg-hunt .cg-scene canvas { position:absolute; inset:0; }
+#cg-hunt .cg-settings-sheet { max-width:720px; margin:0 auto; height:var(--tablet-height,100vh); min-height:0; padding-top:calc(24px + env(safe-area-inset-top,0px)); padding-bottom:calc(20px + env(safe-area-inset-bottom,0px)); overflow:hidden; touch-action:pan-y; }
+#cg-hunt .cg-settings-body { overflow-y:auto; }
+#cg-hunt .cg-game,#cg-hunt .cg-end { height:var(--tablet-height,100vh); min-height:0; overflow:hidden; touch-action:none; }
+#cg-hunt .cg-game-head { height:calc(60px + env(safe-area-inset-top,0px)); padding-top:calc(10px + env(safe-area-inset-top,0px)); }
+#cg-hunt .cg-arena { height:calc(var(--tablet-height,100vh) - 60px - env(safe-area-inset-top,0px)); min-height:0; }
+#cg-hunt button,#cg-hunt select { -webkit-tap-highlight-color:transparent; }
+#cg-hunt button { -webkit-user-select:none; user-select:none; }
+#cg-hunt [hidden] { display:none!important; }
+@media(min-width:1100px) { #cg-hunt .cg-head { padding-left:44px; padding-right:44px; } #cg-hunt .cg-hero { padding:0 40px; } #cg-hunt .cg-toolbar { padding-left:44px; padding-right:44px; } }
+@media(max-width:620px) { #cg-hunt .cg-head { padding-left:20px; padding-right:20px; padding-top:calc(16px + env(safe-area-inset-top,0px)); } #cg-hunt .cg-toolbar { padding-bottom:calc(20px + env(safe-area-inset-bottom,0px)); } }
+@media(max-height:560px) and (min-width:621px) { #cg-hunt .cg-head { padding-top:calc(10px + env(safe-area-inset-top,0px)); } #cg-hunt .cg-toolbar { padding-bottom:calc(14px + env(safe-area-inset-bottom,0px)); } }

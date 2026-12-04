@@ -1,0 +1,27 @@
+{
+  "name": "catgamer",
+  "version": "0.3.0",
+  "catgamer": {
+    "androidVersionCode": 14
+  },
+  "private": true,
+  "description": "An offline screen toy for cats, with a PWA and an Android app.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tomo-0206/CatGamer.git"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "python3 pwa/build.py",
+    "test": "node scripts/check.cjs",
+    "test:pwa": "node scripts/check.cjs --pwa",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.169.1"
+  }
+}

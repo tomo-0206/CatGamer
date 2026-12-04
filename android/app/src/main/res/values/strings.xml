@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="navigation_settings_unavailable">Look for 3-button navigation in your device Settings</string>
+    <string name="enable_app_pinning">Enable app pinning in device Settings</string>
+    <string name="unpin_with_system">The app is still pinned. Use the system unpinning method</string>
+</resources>
